@@ -1,0 +1,10 @@
+{
+ "display_names": {"lily-bird": "Lily Bi.", "lily-boreham": "Lily Bo."},
+ "minor_pro": ["charlie-sandich", "isla-fish-sharman"],
+ "rename": {"rhys-ballinger": ["Johnathan Quinlan", "johnathan-quinlan"]},
+ "unpublished": [],
+ "scrub": [["Geelong Catholic Combined Schools Musical", "School production"], ["Saint Ignatius College Geelong", "School production"]],
+ "reels": {"chanda-anderson-prior": "https://youtu.be/PTYif7fx2GY", "haley-mccudden": "https://youtu.be/O9ugoS8h4AE"},
+ "cn_name_alias": {"hayley-noy": "Hayley Moseley", "jessi-neilsen-carre-o": "Jessica Neilsen Carreño", "aela-caira-dualan": "Caira", "tania-hewlett-o-neill": "Tania Hewlett ONeill", "madi-peake": "Madison Peake", "pauline-loubey-barnes": "Pauli Loubey-Barnes", "chanda-anderson-prior": "Chanda Anderson Prior", "rhys-ballinger": "Johnathan Quinlan", "amy-ferbe-ar": "Amy Ferbezar", "brittany-sky": "Brittany Juilfs", "grace-staples": "Gracie Staples", "ava-rose-houben-carter": "Ava Rose"},
+ "headshot_source_overrides": {"ella-greenwood": "drive", "evie-coppock": "drive", "samira-reason": "drive", "oliver-horgan": "drive", "jayden-adcock": "drive", "kael-serin-d-alterio": "drive", "helen-bongers": "drive", "meryl-whiteside": "drive"}
+}
