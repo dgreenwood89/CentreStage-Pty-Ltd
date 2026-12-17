@@ -5,7 +5,7 @@ This folder holds what the fortnightly scheduled task needs to rebuild the Our T
 - `roster_snapshot.json`: the talent on the page at the last run (key, name, first, last, type youth/pro, height, Drive folder id, resume file id).
 - `struct.json`: structured resume per talent key. `c` = credits [section, production, role, company, year], `t` = training, `s` = skills, `r` = public showreel URL, `v` = vocal range (never published).
 - `headshots.zip`: cropped 640x800 headshots (`headshots/<key>.jpg`). Unzip before building and re-zip after adding or removing any.
-- `overrides.json`: display-name, stage-name, under-18, scrub and Casting Networks name-alias rules.
+- `overrides.json`: `excluded` lists talent David has removed from the roster (17 Dec 2026). Never add them back, even if the register still shows them as active. Also holds display-name, stage-name, under-18, scrub and Casting Networks name-alias rules.
 - `cnmap.json`: talent key to Casting Networks image id at the last run.
 - `build_roster.py <this folder> <site folder>`: writes `talent-data.js` and `assets/talent-roster/` and removes headshots of talent who have left.
 - `crop_headshot.py <in> <out> [--fill]`: makes the standard 4:5 face-centred crop.

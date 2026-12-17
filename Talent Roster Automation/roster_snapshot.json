@@ -50,16 +50,6 @@
   "resume": "1p7aFWmqHjVOqhE9cnFuSYsH0y9hs2u57"
  },
  {
-  "key": "audrey-jin",
-  "name": "Audrey Jin",
-  "first": "Audrey",
-  "last": "Jin",
-  "type": "youth",
-  "height": "140",
-  "folder": "1KIE05-C4mp6Y2H31aNGj8ocRQclSDtjg",
-  "resume": "1Vmln2QVjzgq55wEIP77nT1prnnTv4iHo"
- },
- {
   "key": "bronte-rodgers",
   "name": "Bronte Rodgers",
   "first": "Bronte",
@@ -220,16 +210,6 @@
   "resume": ""
  },
  {
-  "key": "ivy-micallef",
-  "name": "Ivy Micallef",
-  "first": "Ivy",
-  "last": "Micallef",
-  "type": "youth",
-  "height": "",
-  "folder": "1sw80P3o-r0Fp9eukMwiaeByGLaaSZez-",
-  "resume": "1E0anO5HEwZCds0Mot0h2QeGpjYw2LUSQ"
- },
- {
   "key": "jacob-smith",
   "name": "Jacob Smith",
   "first": "Jacob",
@@ -318,16 +298,6 @@
   "height": "165",
   "folder": "1n8LV6YxvH0W6LcP8EPr3OaZk6l_7ZF5n",
   "resume": "1fO3wbSaHOIUkTMht_T-eduUjqmbDwi6k"
- },
- {
-  "key": "madison-shaw",
-  "name": "Madison Shaw",
-  "first": "Madison",
-  "last": "Shaw",
-  "type": "youth",
-  "height": "170",
-  "folder": "1wRhWJqKmHF1PkhqDgrNr_vnRPzVHFdye",
-  "resume": ""
  },
  {
   "key": "max-richter",
@@ -1220,16 +1190,6 @@
   "resume": "1GUnIdIjz22nGwbFhvG0HRXUn-EYE7JT6"
  },
  {
-  "key": "charlton-keogh",
-  "name": "Charlton Keogh",
-  "first": "Charlton",
-  "last": "Keogh",
-  "type": "youth",
-  "height": "160",
-  "folder": "1g_zEFzNB-1pmVhrTJ99Pw8bOqxNGcbjX",
-  "resume": "1o5v6qhc2UggJCep--48IbAqr0rRuyhsr"
- },
- {
   "key": "melissa-martins",
   "name": "Melissa Martins",
   "first": "Melissa",
@@ -1258,5 +1218,25 @@
   "height": "160",
   "folder": "1e1Rpain_RIqImHln6t9fdmZFLDAdRlJS",
   "resume": "1PsrKPw3OiTl0bh-DKkd8RVmEJj8BH9AP"
+ },
+ {
+  "key": "lucy-robertson",
+  "name": "Lucy Robertson",
+  "first": "Lucy",
+  "last": "Robertson",
+  "type": "pro",
+  "height": "155",
+  "folder": "1XFrYzMpqRKB0VeQJrXMaQ7WfffHXbv1N",
+  "resume": "1oI-rEo4yTL5F6zr-_O27lAZ0C2ujvJo7"
+ },
+ {
+  "key": "lily-mcintosh",
+  "name": "Lily McIntosh",
+  "first": "Lily",
+  "last": "McIntosh",
+  "type": "pro",
+  "height": "159",
+  "folder": "1PqJAptW2eaQPJiNlca3nk3NJ-mRrZWI8",
+  "resume": ""
  }
 ]
